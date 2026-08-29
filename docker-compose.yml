@@ -7,7 +7,7 @@ services:
       - ./frontend:/app
       - /app/node_modules
     command: sh -c "npm install && npm run messages:extract && npm run compile && npm run dev -- --host 0.0.0.0 --port 5173"
-    restart: always
+    restart: unless-stopped
     ports:
       - "${FRONTEND_PORT:-3031}:5173"
     networks:
@@ -29,7 +29,7 @@ services:
     volumes:
       - ./backend:/app
     command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
-    restart: always
+    restart: unless-stopped
     ports:
       - "127.0.0.1:8003:8000"
     environment:
