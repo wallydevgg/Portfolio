@@ -229,39 +229,39 @@ msgstr "Changes the interface language of the dashboard and the public site. The
 msgid "Contact form submissions are stored securely in our database. We retain this information for up to 12 months, after which it may be permanently deleted. Spam messages are deleted periodically."
 msgstr ""
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:142
+#: src/pages/Home/Sections/Contact/Contact.jsx:159
 msgid "contact.email"
 msgstr "Email"
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:85
+#: src/pages/Home/Sections/Contact/Contact.jsx:101
 msgid "contact.error"
 msgstr "Something went wrong. Please try again."
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:168
+#: src/pages/Home/Sections/Contact/Contact.jsx:185
 msgid "contact.message"
 msgstr "Message"
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:130
+#: src/pages/Home/Sections/Contact/Contact.jsx:147
 msgid "contact.name"
 msgstr "Name"
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:191
+#: src/pages/Home/Sections/Contact/Contact.jsx:204
 msgid "contact.send"
 msgstr "Send message"
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:191
+#: src/pages/Home/Sections/Contact/Contact.jsx:204
 msgid "contact.sending"
 msgstr "Sending..."
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:156
+#: src/pages/Home/Sections/Contact/Contact.jsx:173
 msgid "contact.subject"
 msgstr "Subject"
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:108
+#: src/pages/Home/Sections/Contact/Contact.jsx:125
 msgid "contact.success"
 msgstr "Message sent! I'll get back to you soon."
 
-#: src/pages/Home/Sections/Contact/Contact.jsx:100
+#: src/pages/Home/Sections/Contact/Contact.jsx:117
 msgid "contact.title"
 msgstr "contact"
 
